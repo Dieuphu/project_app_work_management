@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BaiCuoiKy_MaNguonMo"
+        tools:targetApi="31">
+        <activity
+            android:name=".Activity.Lichsucv_Activity2"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.PhanQuyenActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.ThemGhiChuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.XemVaSuaNoteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.TrangGhiChuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.QlcvAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.AddUserActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.QL_NguoiDungActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.TrangQlOfAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.EditProfileUserActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.ProfileUserActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.SuaCVActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.XemChiTietCVActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.ThemMoiCVActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.QlcvUserActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.EditProfileAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.ProfileAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.DangKyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activity.DangkyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

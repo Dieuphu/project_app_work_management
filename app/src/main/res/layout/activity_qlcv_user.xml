@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.QlcvUserActivity">
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabThemCV"
+        android:backgroundTint="#9D9999"
+        android:clickable="true"
+        android:layout_margin="5dp"
+        android:src="@drawable/baseline_add_24"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:tooltipText="Thêm mới công việc"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/backapp"
+        android:padding="10dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            android:layout_marginLeft="10dp"
+            android:padding="5dp"
+            android:alpha="0.8">
+            <ImageView
+                android:id="@+id/imgProfile"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/user"/>
+            <TextView
+                android:id="@+id/tvTenNguoiDung"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:text="Tên người dùng"
+                android:textColor="#FFFFFF"
+                android:textSize="15dp"
+                android:layout_gravity="center_vertical"
+                android:textStyle="bold"
+                android:layout_weight="3" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginLeft="10dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnTatCa"
+                android:layout_width="55dp"
+                android:layout_height="30dp"
+                android:text="Trang chủ"
+                android:textSize="10sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#5C0C9B0C"
+                android:padding="0dp" />
+            <Button
+                android:id="@+id/btnGhiChu"
+                android:layout_width="55dp"
+                android:layout_height="30dp"
+                android:layout_marginLeft="10dp"
+                android:text="Ghi chú"
+                android:textSize="10sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#5C0C9B0C"
+                android:padding="0dp" />
+            <Button
+                android:id="@+id/btnlichsu"
+                android:layout_width="55dp"
+                android:layout_height="30dp"
+                android:layout_marginLeft="10dp"
+                android:text="Lịch sử"
+                android:textSize="10sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#5C0C9B0C"
+                android:padding="0dp" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginLeft="10dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Danh sách công việc "
+                android:textColor="@color/white"/>
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="10dp"
+            android:layout_weight="1">
+
+            <ListView
+                android:id="@+id/lvcongviec"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
